@@ -1,0 +1,6 @@
+speaker_id,url,path,gender,age_group,consent,license,trim_start,trim_end,split,notes
+SPK01,https://www.youtube.com/watch?v=AAAAAAAAAAA,,M,40-49,yes,standard-youtube,0:45,38:10,,Алгоритм лекц 3; эхний 45 сек хөгжимтэй intro
+SPK01,https://www.youtube.com/watch?v=BBBBBBBBBBB,,M,40-49,yes,standard-youtube,,,,Алгоритм лекц 7
+SPK02,https://www.youtube.com/watch?v=CCCCCCCCCCC,,F,30-39,pending,standard-youtube,0:20,,,Зөвшөөрлийн хариу хүлээж байна
+SPK03,https://www.youtube.com/watch?v=DDDDDDDDDDD,,F,20-29,yes,cc-by,,52:00,test,гараар test-д тогтоосон
+SPK04,https://www.youtube.com/watch?v=EEEEEEEEEEE,data/incoming/lecture_04.mp4,M,50-59,yes,standard-youtube,,,,өөрөө татсан mp4; url нь зөвхөн бүртгэлд

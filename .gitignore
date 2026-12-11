@@ -1,0 +1,20 @@
+# Өгөгдөл, бичлэг — GitHub руу оруулахгүй
+Data/
+dataset/
+webapp_jobs/
+*_clean_work/
+*.mp4
+*.mkv
+*.webm
+*.wav
+*.m4a
+
+# Загвар (хэт том)
+models/
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
